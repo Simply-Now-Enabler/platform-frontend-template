@@ -30,7 +30,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v6
         with:
-          node-version: '22'
+          node-version: '24'
       - name: Install dependencies
         env:
           # Read-only PAT (read:packages) that authenticates the .npmrc to GitHub Packages so
